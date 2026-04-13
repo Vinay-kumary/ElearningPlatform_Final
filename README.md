@@ -1,50 +1,32 @@
-# E-Learning Platform
-When open folder ( cd Backend ) - step 1
-( dir ) - step 2
-( dotnet run ) - step 3
-## Overview
-This is a full-stack e-learning platform built using ASP.NET Core, C#, SQL Server, HTML, CSS, and JavaScript.
+# E-Learning Platform (Full Stack)
 
-## Modules
-- Dashboard Module
-- Courses Module
-- Quiz Module
-- Profile Module
-- API Module
-
-## Technologies Used
-- ASP.NET Core
-- C#
+## 🚀 Technologies Used
+- ASP.NET Core Web API
 - SQL Server
-- Entity Framework Core
-- HTML
-- CSS
-- JavaScript
-- Swagger
+- HTML, CSS, JavaScript
+- Bootstrap
 
-## Features
-- User registration
-- Course management
-- Lesson management
-- Quiz submission
-- Result tracking
-- Profile display
+## 📌 Features
+- User Registration
+- Course Management
+- Quiz System
+- Score Tracking
+- Dashboard with Progress
 
-## APIs
-- Users API
-- Courses API
-- Lessons API
-- Quiz API
-- Results API
+## 🔄 Workflow
+User → Course → Lesson → Quiz → Question → Submit → Result
 
-## Testing
-- Course CRUD
-- Quiz scoring
-- LINQ filtering
-- API response validation
-- Exception handling
+## ▶️ How to Run
 
-## SQL
-SQL queries are included in SQLQueries.sql
+### Backend
+cd Backend
+dotnet run
 
+### Frontend
+Open index.html using Live Server
 
+## 📊 API Testing
+Use Swagger UI to test APIs
+
+## 👨‍💻 Author
+Vinay Kumar
